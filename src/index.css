@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.img-qr {
+  padding: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  max-width: 100%;
+  height: auto;
+}
+
+.input-label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+  font-weight: 15px;
+  font-weight: 500;
+}
+input {
+  padding: 12px;
+  margin-bottom: 20px;
+  width: 100%;
+  font-size: 16px;
+  border: 2px solid #3498db;
+}
+button {
+  padding: 15px;
+  font-size: 18px;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.gen-btn {
+  background-color: #3498db;
+}
+.download-btn {
+  background-color: #178911;
+  cursor: not-allowed;
+}
+.download-btn:hover{
+    background-color: #23c01b;
+}
+.gen-btn:hover {
+  background-color: #6bbcf3;
+
+}
+.app-container h1{
+    font-weight: 500;
+    font-size: 18px;
+    color:#3498db;
+    border-bottom: 1px solid #ccc;
+    padding:10px 10px;
+}
